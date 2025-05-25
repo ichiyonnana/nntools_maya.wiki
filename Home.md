@@ -17,7 +17,7 @@ nnlauncher.core.main()
 
 | パッケージ名      | 説明                      |
 |------------------|--------------------------|
-| [nnalign](./tree/main/nnalign)          | アライン関連               |
+| [nnalign](./nnalign)          | アライン関連               |
 | [nnanim](./tree/main/nnanim)            | ポーズ補助関連             |
 | [nncamera](./tree/main/nncamera)        | カメラ関連                 |
 | [nncurve](./tree/main/nncurve)          | カーブによるモデリングツール |
