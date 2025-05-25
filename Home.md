@@ -18,24 +18,24 @@ nnlauncher.core.main()
 | パッケージ名      | 説明                      |
 |------------------|--------------------------|
 | [nnalign](./nnalign)          | アライン関連               |
-| [nnanim](./tree/main/nnanim)            | ポーズ補助関連             |
-| [nncamera](./tree/main/nncamera)        | カメラ関連                 |
-| [nncurve](./tree/main/nncurve)          | カーブによるモデリングツール |
-| [nndeform](./tree/main/nndeform)        | デフォーマ関連             |
-| [nnlattice](./tree/main/nnlattice)      | ラティス関連               |
-| [nnlauncher](./tree/main/nnlauncher)    | ランチャー                 |
-| [nnmirror](./tree/main/nnmirror)        | モデリング全般             |
-| [nnmisc](./tree/main/nnmisc)            | UIを持たない機能           |
-| [nnprimitive](./tree/main/nnprimitive)  | プリミティブ生成関連       |
-| [nnringwidth](./tree/main/nnringwidth)  | エッジ幅調整ツール         |
-| [nnsimplify](./tree/main/nnsimplify)    | エッジのスムージングツール |
-| [nnskin](./tree/main/nnskin)            | ウェイト関連               |
-| [nnstraighten](./tree/main/nnstraighten)| 直線化ツール               |
-| [nnsubdiv](./tree/main/nnsubdiv)        | サブディビジョン関連       |
-| [nnsweep](./tree/main/nnsweep)          | sweepMesh 補助ツール       |
-| [nntransform](./tree/main/nntransform)  | トランスフォーム関連       |
-| [nnutil](./tree/main/nnutil)            | 起動出来ない共有コード     |
-| [nnuvtoolkit](./tree/main/nnuvtoolkit)  | UV関連                     |
-| [nnvcolor](./tree/main/nnvcolor)        | 頂点カラーツール           |
-| [plug-ins](./tree/main/plug-ins)        | プラグイン用本体           |
-| [plugin_util](./tree/main/plugin_util)  | プラグイン用ユーティリティ |
+| [nnanim](./nnanim)            | ポーズ補助関連             |
+| [nncamera](./nncamera)        | カメラ関連                 |
+| [nncurve](./nncurve)          | カーブによるモデリングツール |
+| [nndeform](./nndeform)        | デフォーマ関連             |
+| [nnlattice](./nnlattice)      | ラティス関連               |
+| [nnlauncher](./nnlauncher)    | ランチャー                 |
+| [nnmirror](./nnmirror)        | モデリング全般             |
+| [nnmisc](./nnmisc)            | UIを持たない機能           |
+| [nnprimitive](./nnprimitive)  | プリミティブ生成関連       |
+| [nnringwidth](./nnringwidth)  | エッジ幅調整ツール         |
+| [nnsimplify](./nnsimplify)    | エッジのスムージングツール |
+| [nnskin](./nnskin)            | ウェイト関連               |
+| [nnstraighten](./nnstraighten)| 直線化ツール               |
+| [nnsubdiv](./nnsubdiv)        | サブディビジョン関連       |
+| [nnsweep](./nnsweep)          | sweepMesh 補助ツール       |
+| [nntransform](./nntransform)  | トランスフォーム関連       |
+| [nnutil](./nnutil)            | 起動出来ない共有コード     |
+| [nnuvtoolkit](./nnuvtoolkit)  | UV関連                     |
+| [nnvcolor](./nnvcolor)        | 頂点カラーツール           |
+| [plug-ins](./plug-ins)        | プラグイン用本体           |
+| [plugin_util](./plugin_util)  | プラグイン用ユーティリティ |
