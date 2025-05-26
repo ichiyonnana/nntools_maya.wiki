@@ -24,10 +24,10 @@ nncamera.core.main()
 - リスト : イメージプレーンの Visibility を変更します｡アクティブなら 1 にし､非アクティブなら 0 にします｡ Shift,Ctrl 等で複数選択が出来ます｡
 
 下部ボタン
-- [TearOff] : 
-- [Toggle Display] : 
-- [Hide Camera] : 
-- [Fix Panel] : 
-- [ ]Fix Panel : 
-- [LookThroughParent] : 
-- [CreateImagePlane] : 
+- [TearOff] : 別ウィンドウで新しいビューポートを作成します｡
+- [Toggle Display] : 全てのイメージプレーンの lokking through camera / in all views をトグルします｡
+- [Hide Camera] : 全てのビューポートでカメラを非表示にします｡
+- [Fix Panel] : カメラの切り替え対象を現在アクティブなパネルに固定します｡
+- [ ]Fix Panel : パネルの固定が有効な場合にチェックが入ります｡
+- [LookThroughParent] : 全てのイメージプレーンの looking through camera にイメージプレーンの親となっているカメラに設定します｡
+- [CreateImagePlane] : リストでアクティブになっているカメラの子にイメージプレーンを作成します｡
