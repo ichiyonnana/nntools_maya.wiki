@@ -4,6 +4,8 @@
 # Basic Usage
 以下のコードで起動できます｡
 ```python
+import nnanim.core
+nnanim.core.main()
 ```
 
 ## UI
