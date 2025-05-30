@@ -37,5 +37,5 @@ nnlauncher.core.main()
 | [nnutil](./nnutil)            | 起動出来ない共有コード     |
 | [nnuvtoolkit](./nnuvtoolkit)  | UV関連                     |
 | [nnvcolor](./nnvcolor)        | 頂点カラーツール           |
-| [plug-ins](./plug-ins)        | プラグイン用本体           |
-| [plugin_util](./plugin_util)  | プラグイン用ユーティリティ |
+| [plug-ins](./plug-ins)        | プラグイン用 (本体)           |
+| [plugin_util](./plugin_util)  | プラグイン用 (ユーティリティ) |
