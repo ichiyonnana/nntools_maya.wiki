@@ -9,7 +9,21 @@ nncurve.core.main()
 ```
 
 1. メッシュのエッジを選択して [Make Curve] を押下するとエッジからカーブを作成します｡ (最後に作成されたカーブがアクティブなカーブとして記憶されます)
+
+    <img width="288" alt="image" src="https://github.com/user-attachments/assets/b41e3d51-1722-4e46-b73e-08109cd1b36a" />
+    <img width="257" alt="image" src="https://github.com/user-attachments/assets/9fc91e29-0d7b-4946-bfe4-e4ca55859a56" />
+
 1. カーブを編集した後 [Fit to Curve] を押下すると元のエッジがカーブの形状に一致するように変形されます｡
+
+    <img width="271" alt="image" src="https://github.com/user-attachments/assets/9d13ef8e-daf4-490d-a5c3-eee01f2f508e" />
+    <img width="271" alt="image" src="https://github.com/user-attachments/assets/a0fbbcd5-3cdb-47ec-a4e7-4a9e127ed5c8" />
+
+1. 複数のカーブを同時に作成することができます｡エッジ同士が接しているところは交点として扱われ別のカーブに分割されます｡
+
+    <img width="278" alt="image" src="https://github.com/user-attachments/assets/e7f64664-c7c0-4f19-8d2a-b5e06b6e8f22" />
+    <img width="258" alt="image" src="https://github.com/user-attachments/assets/91ed80c4-613e-4ae4-b1a3-bb65d08b5a57" />
+
+
 
 ## UI
 ![image](https://github.com/user-attachments/assets/db91a265-0811-41c4-9029-6b97bf64c1b6)
