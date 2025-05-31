@@ -7,7 +7,21 @@
 import nnskin.core
 nnskin.core.main()
 ```
+1. ウェイトが不均一なメッシュ｡
 
+    <img width="475" alt="image" src="https://github.com/user-attachments/assets/caf66492-413b-4971-91f0-4f205ba48674" />
+
+1. ウェイトをグラデーションにしたい始点と終点を選択して基準点に指定します｡
+
+    <img width="484" alt="image" src="https://github.com/user-attachments/assets/43671682-440c-4b52-aa9a-f778f4967908" />
+
+1. ウェイトを設定したい頂点を選択して Linearize を実行します｡
+
+    <img width="488" alt="image" src="https://github.com/user-attachments/assets/5297ff6c-d346-4eac-935c-ed374dacee5c" />
+
+1. 始点から終点へのグラデーションが設定されます｡
+
+    <img width="482" alt="image" src="https://github.com/user-attachments/assets/e740a1e0-95ae-44bf-b4c6-60d6626bfb21" />
 
 ## UI
 <img width="210" alt="image" src="https://github.com/user-attachments/assets/f4a25d47-1667-4af2-be6b-9d291c01f7a6" />
