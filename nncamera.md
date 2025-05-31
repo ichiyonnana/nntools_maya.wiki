@@ -12,9 +12,8 @@ nncamera.core.main()
 <img width="275" alt="image" src="https://github.com/user-attachments/assets/033c29c7-6e36-44be-a273-201653dd3eb1" />
 
 左側(カメラリスト)
-
 - [Update] : カメラリストを更新します｡
-- [Select] : リストでアクティブなカメラを選択します｡
+- [Select] : リストでアクティブになっているカメラをシーンで選択状態にします｡
 - [Lock] : リストでアクティブなカメラのTRSをロックします｡
 
 右側(イメージプレーンリスト)
