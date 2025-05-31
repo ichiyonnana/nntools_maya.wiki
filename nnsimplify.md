@@ -7,8 +7,12 @@
 import nnsimplify.core
 nnsimplify.core.main()
 ```
+メッシュの連続するエッジを選択して各ボタンを押すと形状が単純化されます｡
 
-メッシュの連続するエッジを選択して各ボタンを押すと単純化が実行されます｡
+<img width="236" alt="image" src="https://github.com/user-attachments/assets/768215a5-8785-4962-b13f-907f7ffb0544" />
+<img width="257" alt="image" src="https://github.com/user-attachments/assets/5808f7a1-81d7-42ef-b94f-202fc57d0e8f" />
+
+
 
 ## UI
 <img width="191" alt="image" src="https://github.com/user-attachments/assets/a2b59176-46da-41d9-972d-37d2e1cf1755" />
