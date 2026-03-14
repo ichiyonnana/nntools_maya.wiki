@@ -5,6 +5,8 @@ Maya 向けモデリング補助ツールです｡ドキュメントは整備中
 Pythonのパスが通っているディレクトリにファイルをコピーしてください｡
 実行には PyMEL が必要です｡ (廃止予定)
 
+PyMEL を簡単にインストールするスクリプト [pymel_installer](https://github.com/ichiyonnana/pymel_installer)
+
 # Basic Usage
 以下のコードでランチャーを起動できます｡
 ```python
